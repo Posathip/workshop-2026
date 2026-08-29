@@ -20,4 +20,4 @@ jobs:
           username: ${{ secrets.SSH_USER }}
           key: ${{ secrets.SSH_PRIVATE_KEY }}
           source: "."
-          target: "/home/test2569/domains/test2569.consolutechcloud.com/public_html"
+          target: "/home/tttest/domains/tttest.consolutechcloud.com/public_html"
